@@ -1,29 +1,33 @@
-# Welcome to your Lovable project
+# LATIYAL
 
-This project was built with [Lovable](https://lovable.dev).
+Minimal foundation for the LATIYAL wooden furniture and handicrafts website.
 
-## Build with Lovable
+## Stack
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- TanStack Start with file-based routing
+- React and TypeScript
+- Tailwind CSS v4
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
 ```
 
-## Built with
+Create a production build with `bun run build` and run the test suite with `bun test`.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Routes
+
+| Path | Page |
+| --- | --- |
+| `/` | Home |
+| `/collections` | Collections |
+| `/products` | Products |
+| `/infrastructure` | Infrastructure |
+| `/global-presence` | Global Presence |
+| `/our-process` | Our Process |
+| `/about-us` | About Us |
+| `/contact-us` | Contact Us |
+
+Each page is a route module in `src/routes/`. Shared navigation and footer live under `src/components/`, and brand tokens are defined in `src/styles.css`.
